@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:44:48+00:00",
+ "updated": "2026-12-26T09:17:27+00:00",
  "tracks": {
   "65880833": {
    "artist": "MINELLI",
@@ -22598,9 +22598,13 @@
     {
      "value": 28,
      "datetime": "2026-07-05T04:23:51+00:00"
+    },
+    {
+     "value": 25,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 10.790697674418604,
+   "position_avg": 11.113636363636363,
    "spotify": {
     "track": "spotify:track:6qqrTXSdwiJaq8SO0X2lSe",
     "album": "spotify:album:6xomx5ekO7qHDvDh57rZ5S",
@@ -25581,9 +25585,13 @@
     {
      "value": 28,
      "datetime": "2026-07-12T04:11:23+00:00"
+    },
+    {
+     "value": 18,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 14.26923076923077,
+   "position_avg": 14.407407407407407,
    "spotify": {
     "track": "spotify:track:1qbmS6ep2hbBRaEZFpn7BX",
     "album": "spotify:album:0Bv6OJO0L5gcf20DMww54a",
@@ -25768,9 +25776,13 @@
     {
      "value": 28,
      "datetime": "2026-07-26T04:11:26+00:00"
+    },
+    {
+     "value": 6,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 9.476190476190476,
+   "position_avg": 9.318181818181818,
    "spotify": {
     "track": "spotify:track:53iuhJlwXhSER5J2IYYv1W",
     "album": "spotify:album:4a6NzYL1YHRUgx9e3YZI6I",
@@ -25909,9 +25921,13 @@
     {
      "value": 30,
      "datetime": "2026-08-20T03:39:21+00:00"
+    },
+    {
+     "value": 11,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 13.8125,
+   "position_avg": 13.727272727272727,
    "spotify": {
     "track": "spotify:track:55lijDD6OAjLFFUHU9tcDm",
     "album": "spotify:album:01sqwTOTrN9gaYQc1rr6Zw",
@@ -26071,9 +26087,13 @@
     {
      "value": 23,
      "datetime": "2026-04-28T04:15:59+00:00"
+    },
+    {
+     "value": 20,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 8.35,
+   "position_avg": 8.904761904761905,
    "spotify": {
     "track": "spotify:track:3Dy4xsff7c0fRaTJpA54yd",
     "album": "spotify:album:39FHrt5YWp4HY7dHDn8Owz",
@@ -26574,9 +26594,13 @@
     {
      "value": 29,
      "datetime": "2026-08-09T04:12:00+00:00"
+    },
+    {
+     "value": 9,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 12.0,
+   "position_avg": 11.869565217391305,
    "spotify": {
     "track": "spotify:track:3yWuTOYDztXjZxdE2cIRUa",
     "album": "spotify:album:4a6NzYL1YHRUgx9e3YZI6I",
@@ -26799,9 +26823,13 @@
     {
      "value": 17,
      "datetime": "2026-09-12T07:32:07+00:00"
+    },
+    {
+     "value": 1,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 8.16,
+   "position_avg": 7.884615384615385,
    "spotify": {
     "track": "spotify:track:12bYYQaLqHliSXvRIYlq8G",
     "album": "spotify:album:2YOfpbW6kCd2XHW2Ln2Uih",
@@ -27216,9 +27244,13 @@
     {
      "value": 24,
      "datetime": "2026-06-14T04:31:30+00:00"
+    },
+    {
+     "value": 19,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 12.88888888888889,
+   "position_avg": 13.210526315789474,
    "spotify": {
     "track": "spotify:track:3qhlB30KknSejmIvZZLjOD",
     "album": "spotify:album:4JDXBZdRPId4devseaAOKH",
@@ -27512,9 +27544,13 @@
     {
      "value": 29,
      "datetime": "2026-05-17T04:25:03+00:00"
+    },
+    {
+     "value": 27,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 10.916666666666666,
+   "position_avg": 12.153846153846153,
    "spotify": {
     "track": "spotify:track:3oTuTpF1F3A7rEC6RKsMRz",
     "album": "spotify:album:24f1GFXCkViGoRpmGqlSSl",
@@ -27637,9 +27673,13 @@
     {
      "value": 30,
      "datetime": "2026-10-03T08:45:41+00:00"
+    },
+    {
+     "value": 12,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 16.142857142857142,
+   "position_avg": 16.0,
    "spotify": {
     "track": "spotify:track:6sGIMrtIzQjdzNndVxe397",
     "album": "spotify:album:0l8zYqoUeBYg47Gmevq9HZ",
@@ -28233,9 +28273,13 @@
     {
      "value": 27,
      "datetime": "2026-12-19T08:49:22+00:00"
+    },
+    {
+     "value": 2,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 10.928571428571429,
+   "position_avg": 10.620689655172415,
    "spotify": {
     "track": "spotify:track:7ogpGbKc4Io6NCU6ydxXwZ",
     "album": "spotify:album:1tJQ5Mp1XSf7waZzH6KhlJ",
@@ -28318,9 +28362,13 @@
     {
      "value": 20,
      "datetime": "2026-08-20T03:39:21+00:00"
+    },
+    {
+     "value": 24,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 17.444444444444443,
+   "position_avg": 17.789473684210527,
    "spotify": {
     "track": "spotify:track:7tICCrK3CcyRFKza7yrR0z",
     "album": "spotify:album:5KzDGTJ3sGlfuwSryRB4p4",
@@ -28408,9 +28456,13 @@
     {
      "value": 16,
      "datetime": "2026-10-24T07:47:29+00:00"
+    },
+    {
+     "value": 4,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 10.714285714285714,
+   "position_avg": 10.266666666666667,
    "spotify": {
     "track": "spotify:track:2Lb9ww5vZAnveWnrFQfAKR",
     "album": "spotify:album:20tsEm7Eiww4EqHRYzWdyH",
@@ -28539,9 +28591,13 @@
     {
      "value": 28,
      "datetime": "2026-08-26T03:46:56+00:00"
+    },
+    {
+     "value": 17,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 16.333333333333332,
+   "position_avg": 16.384615384615383,
    "spotify": {
     "track": "spotify:track:68lbSrXDORS51pmyjZv712",
     "album": "spotify:album:3ukkRHDHbN8tNRPKsGZR1h",
@@ -28624,9 +28680,13 @@
     {
      "value": 19,
      "datetime": "2026-10-03T08:45:41+00:00"
+    },
+    {
+     "value": 21,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 17.5,
+   "position_avg": 17.68421052631579,
    "spotify": {
     "track": "spotify:track:7gtG45ieyQzKtNKobfLd49",
     "album": "spotify:album:69BqE1V8Bzb9GCyeP1fFeR",
@@ -29000,9 +29060,13 @@
     {
      "value": 28,
      "datetime": "2026-11-14T09:41:29+00:00"
+    },
+    {
+     "value": 7,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 8.476190476190476,
+   "position_avg": 8.409090909090908,
    "spotify": {
     "track": "spotify:track:5yvVYFDUpbnjcnRBgjwTzM",
     "album": "spotify:album:6KFq3hJB6JnNvDbEHRvPoK",
@@ -29081,9 +29145,13 @@
     {
      "value": 23,
      "datetime": "2026-09-26T08:12:21+00:00"
+    },
+    {
+     "value": 28,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 18.176470588235293,
+   "position_avg": 18.72222222222222,
    "spotify": {
     "track": "spotify:track:4xpgAJsYNK9oWbFHm40yyK",
     "album": "spotify:album:59WUvoIGrL6FrhwhUYgNeM",
@@ -29162,9 +29230,13 @@
     {
      "value": 23,
      "datetime": "2026-10-24T07:47:29+00:00"
+    },
+    {
+     "value": 16,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 13.235294117647058,
+   "position_avg": 13.38888888888889,
    "spotify": {
     "track": "spotify:track:6gkbtMtioHgtyGjrMel6ei",
     "album": "spotify:album:4OMvPbXaYlbUm6TnwyXGct",
@@ -29312,9 +29384,13 @@
     {
      "value": 5,
      "datetime": "2026-12-19T08:49:22+00:00"
+    },
+    {
+     "value": 3,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 5.294117647058823,
+   "position_avg": 5.166666666666667,
    "spotify": {
     "track": "spotify:track:2g5kPQh1EexoG8kGZH2nOZ",
     "album": "spotify:album:6pSMDQxVmzO16b4feWczz1",
@@ -29389,9 +29465,13 @@
     {
      "value": 28,
      "datetime": "2026-09-26T08:12:21+00:00"
+    },
+    {
+     "value": 29,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 15.625,
+   "position_avg": 16.41176470588235,
    "spotify": {
     "track": "spotify:track:6CAiFxfsp5qIOYs5m7kSZX",
     "album": "spotify:album:1Vs2Q4ghAOsjUiTQoGDBAn",
@@ -29709,9 +29789,13 @@
     {
      "value": 27,
      "datetime": "2026-11-21T10:30:47+00:00"
+    },
+    {
+     "value": 13,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 12.066666666666666,
+   "position_avg": 12.125,
    "spotify": {
     "track": "spotify:track:0kl6Ozan3fuUdCl6TlB15v",
     "album": "spotify:album:374Z5kI6lNCztQV7HItzUJ",
@@ -29782,9 +29866,13 @@
     {
      "value": 30,
      "datetime": "2026-11-28T11:14:06+00:00"
+    },
+    {
+     "value": 15,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 16.733333333333334,
+   "position_avg": 16.625,
    "spotify": {
     "track": "spotify:track:20jbSiX29FDX4oQxBXyUEi",
     "album": "spotify:album:1x159B5VzbDWAGBik5cr1z",
@@ -29966,9 +30054,13 @@
     {
      "value": 21,
      "datetime": "2026-12-19T08:49:22+00:00"
+    },
+    {
+     "value": 5,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 6.947368421052632,
+   "position_avg": 6.85,
    "spotify": {
     "track": "spotify:track:0kosUz0jePvjiz4ctmR6wL",
     "album": "spotify:album:2eeufspLkAubwTJfOGSrI8",
@@ -30059,9 +30151,13 @@
     {
      "value": 19,
      "datetime": "2026-12-11T18:54:46+00:00"
+    },
+    {
+     "value": 10,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 11.25,
+   "position_avg": 11.19047619047619,
    "spotify": {
     "track": "spotify:track:4qW3BbQAwZsrnu8a3ZRdyT",
     "album": "spotify:album:7Cdqksm4yTfiq0EfKPa86M",
@@ -30140,9 +30236,13 @@
     {
      "value": 30,
      "datetime": "2026-12-11T18:54:46+00:00"
+    },
+    {
+     "value": 8,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 8.941176470588236,
+   "position_avg": 8.88888888888889,
    "spotify": {
     "track": "spotify:track:25DgjoTlKK8KjstM4cZ8L2",
     "album": "spotify:album:7sCzauzbInQn7NEsvTAtqq",
@@ -30330,9 +30430,13 @@
     {
      "value": 25,
      "datetime": "2026-10-17T07:23:36+00:00"
+    },
+    {
+     "value": 26,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 9.916666666666666,
+   "position_avg": 11.153846153846153,
    "spotify": {
     "track": "spotify:track:4hFDFmMnSYZ32ssqNUOCjt",
     "album": "spotify:album:5spP5OwikL076tVBuw7gb8",
@@ -30472,9 +30576,13 @@
     {
      "value": 16,
      "datetime": "2026-12-04T03:47:20+00:00"
+    },
+    {
+     "value": 23,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 15.714285714285714,
+   "position_avg": 16.2,
    "spotify": {
     "track": "spotify:track:4qDBXgjpBItXeXoCLdEuS6",
     "album": "spotify:album:4jM92VN44r0AGwSAXGfKI4",
@@ -30707,9 +30815,13 @@
     {
      "value": 6,
      "datetime": "2026-12-19T08:49:22+00:00"
+    },
+    {
+     "value": 14,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 4.5,
+   "position_avg": 5.363636363636363,
    "spotify": {
     "track": "spotify:track:3ouNEk0tv5TTi8VWMe1xbX",
     "album": "spotify:album:3ybCwWDhYDt2GYSCYFiF83",
@@ -30863,9 +30975,13 @@
     {
      "value": 23,
      "datetime": "2026-12-11T18:54:46+00:00"
+    },
+    {
+     "value": 30,
+     "datetime": "2026-12-26T09:17:26+00:00"
     }
    ],
-   "position_avg": 13.533333333333333,
+   "position_avg": 14.5625,
    "spotify": {
     "track": "spotify:track:7zeA0H3xPqjtft7PWjH5ot",
     "album": "spotify:album:3YAJhdX0oklx3Hxyrdll5V",
@@ -32080,6 +32196,23 @@
     "track": "spotify:track:5Xlm6r0hBIxe0OvtfUG9UX",
     "album": "spotify:album:0hT1cJPUyBfkscqU1gMbpa",
     "image": "https://i.scdn.co/image/ab67616d0000b2731de2a89a3db47c711597f2d2"
+   }
+  },
+  "767d18c8": {
+   "artist": "HUNTRX,EJAE,Audrey Nuna,REI AMI,KPop Demon Hunters Cast",
+   "artist_display": "HUNTRX & EJAE & Audrey Nuna & REI AMI & KPop Demon Hunters Cast",
+   "title": "Golden",
+   "positions": [
+    {
+     "value": 22,
+     "datetime": "2026-12-26T09:17:26+00:00"
+    }
+   ],
+   "position_avg": 22.0,
+   "spotify": {
+    "track": "spotify:track:3RXUgPNIbUgFxsDWuBQEt6",
+    "album": "spotify:album:14JkAa6IiFaOh5s0nMyMU9",
+    "image": "https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4"
    }
   }
  }
